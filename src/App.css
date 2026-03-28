@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* The app relies almost entirely on Tailwind CSS utility classes.
+  As long as Tailwind is configured correctly in your project, 
+  these three directives will generate all the necessary styles!
+*/
